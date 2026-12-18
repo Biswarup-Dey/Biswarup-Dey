@@ -19,7 +19,7 @@ I’m a student developer interested in building useful software and learning ho
 
 ## 📊 GitHub Stats
 
-![Biswarup's GitHub stats](https://github-readme-stats.vercel.app/api?username=biswarup-dey&show_icons=true&theme=tokyonight)
+![My GitHub stats](https://github-readme-stats.vercel.app/api?username=biswarup-dey&show_icons=true&theme=tokyonight)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biswarup-dey&layout=compact&theme=tokyonight)
 
