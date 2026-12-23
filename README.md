@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Biswarup
+# 👋 Hi, this is Biswarup
 
 💻 Exploring AI, Physics, and Software Development
 
